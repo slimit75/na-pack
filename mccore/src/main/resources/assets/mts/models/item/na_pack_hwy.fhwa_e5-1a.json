@@ -1,0 +1,6 @@
+{
+  "parent": "mts:item/basic",
+  "textures": {
+    "layer0": "na_pack_hwy:item/poles/fhwa_e5-1a"
+  }
+}

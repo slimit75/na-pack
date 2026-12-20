@@ -15,6 +15,16 @@ A parts pack for Immersive Vehicles.
 '''
 
 [[mods]]
+modId = "na_pack_hwy"
+version = "1.0.0-alpha.5"
+displayName = "NAPack - Highways (updated)"
+displayURL = "https://github.com/slimit75/na-pack"
+authors = "slimit75"
+description = '''
+A parts pack for Immersive Vehicles.
+'''
+
+[[mods]]
 modId = "naroads_hwy"
 version = "1.0.0-alpha.5"
 displayName = "NAPack - Highways"

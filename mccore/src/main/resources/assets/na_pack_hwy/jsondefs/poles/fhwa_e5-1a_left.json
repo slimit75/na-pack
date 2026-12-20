@@ -1,0 +1,44 @@
+{
+	"pole": {
+		"type": "sign"
+	},
+	"definitions": [
+		{
+			"subName": "",
+			"modelName": "sign-2.16",
+			"name": "Exit Gore - Number (left)",
+			"extraMaterialLists": [
+				[]
+			]
+		}
+	],
+	"rendering": {
+		"textObjects": [
+			{
+				"pos": [0.378, 1.026, 0.001],
+				"rot": [0.0, 0.0, 0.0],
+				"scale": 1.29,
+				"fieldName": "Exit Number",
+				"fontName": "naroads:fhwa_series_e",
+				"defaultText": "1",
+				"maxLength": 2,
+				"color": "FFFFFF",
+				"lightsUp": true,
+				"flatLighting": false
+			}
+		],
+		"lightObjects": [],
+		"modelType": "obj"
+	},
+	"general": {
+		"name": "Exit Gore - Number (left)",
+		"stackSize": 32,
+		"materialLists": [
+			[
+				"mts:mtsofficialpack.plating:1"
+			]
+		],
+		"radarWidth": 0.0,
+		"radarRange": 0.0
+	}
+}
